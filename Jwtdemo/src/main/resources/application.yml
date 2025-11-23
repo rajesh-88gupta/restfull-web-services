@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: Jwtdemo
+  datasource:
+    url: jdbc:postgresql://localhost:5432/jwt_demo
+    username: postgres
+    password: root
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+jwt:
+  secret: mJ4G7tKkq8dF4vV1yQ3B9Ws8zPqRwL9m98j3c2Vq5oQ=
+
+server:
+  port: 8081
